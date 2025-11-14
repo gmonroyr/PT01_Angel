@@ -1,0 +1,11 @@
+@startuml 
+actor "Usuario" as u
+component "Analizador Léxico" as al
+component "Analizador sintáctico" as asn
+component "Generador de código" as gc
+
+u --> al
+al --> asn
+asn --> gc
+
+@enduml

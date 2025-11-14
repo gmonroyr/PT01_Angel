@@ -1,0 +1,57 @@
+\chapter{Marco Teórico}
+En esta sección se presenta el marco teórico de la presente investigación, donde se describen los conceptos principales utilizados en este trabajo, que permitirán entender las siguientes secciones y el desarrollo del proyecto.
+
+\section{Compiladores}
+
+En el mundo de la programación los compiladores son los puentes de entendimiento entre las computadoras y los programadores. Su principal función es la traducción o interpretación de los lenguajes de programación a lenguaje máquina (3).
+
+La concepción de los compiladores surgen como las abstracciones necesarias para superar la complejidad intrínseca del hardware temprano, ya que los programadores gastaban mucho tiempo en tareas mecánicas (manejo manual de direcciones de memoria, escritura de rutinas matemáticas básicas repetitivas, etc), haciendo la programación más accesible, eficiente y menos propensa a errores (4). 
+
+Se puede definir entonces que los compiladores son la herramienta de programación por excelencia. Sin embargo su construcción conlleva más de un paso, el primer paso para la compilación de un programa es la lectura y descomposición del programa en pequeñas partes, el encargado de eso es el análisis léxico. 
+
+\section{Análisis léxico}
+El analizador léxico es el encargado de leer el código fuente y procesarlo (3), además lo que genera de salida es el lenguaje seccionado en partes individuales llamadas lexemas, para cada lexema, el analizador léxico produce una salida de token, de la forma: 
+$$    
+<nombreToken, valorAtributo>
+$$
+Por ejemplo, tomemos la operación:
+$$
+num1 + num2 * num3
+$$
+
+La salida resultante del analizador léxico sería la siguiente:
+
+$$
+<id,1> <+> <id,2> <*> <id,3>
+$$
+Donde id es un símbolo abstracto que representa la palabra identificador y 1 es un identificador que apunta a la variable num1. 
+
+Como se muestra en la imagen inferior, el primer filtro o proceso por el que tiene que pasar el lenguaje fuente es el analizador léxico.
+\begin{figure}
+    \centering
+    \includegraphics[width=0.3\textwidth]{figures/lexic.png}    
+    \caption{Componentes de el sistema}
+    \label{fig_componentes}
+\end{figure}
+
+En la figura \ref{fig_componentes} se puede observar la arquitectura lógica de la propuesta del sistema.
+
+
+\begin{figure}
+    \centering
+            \begin{tikzpicture}[->, >=Stealth, shorten >=1pt, node distance=2.2cm, on grid, auto]
+                % Estados
+                \node[state, initial] (q0) {$q_0$};
+                \node[state] (q1) [right=of q0] {$q_1$};
+                \node[state, accepting] (q2) [right=of q1] {$q_2$};
+
+                % Transiciones (con estilos)
+                \path[trans edge]
+                    (q0) edge[bend left] node{a} (q1)
+                    (q1) edge[bend left] node{b} (q0)
+                    (q1) edge node{a} (q2)
+                    (q2) edge[loop right] node{a,b} (q2);
+            \end{tikzpicture}
+            \caption{Ejemplo de Autómata Finito Determinista}
+            \label{fig_afd}
+\end{figure}

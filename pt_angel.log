@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2025.9.1)  14 NOV 2025 16:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2025.9.1)  14 NOV 2025 16:36
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -504,20 +504,20 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 <figures/lexic.png, id=50, 178.6675pt x 400.49625pt>
 File: figures/lexic.png Graphic file (type png)
 <use figures/lexic.png>
-Package pdftex.def Info: figures/lexic.png  used on input line 32.
+Package pdftex.def Info: figures/lexic.png  used on input line 36.
 (pdftex.def)             Requested size: 103.50105pt x 232.00687pt.
 
 ! Argument of \language@active@arg> has an extra }.
 <inserted text> 
                 \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
 ! Paragraph ended before \language@active@arg> was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
@@ -525,25 +525,25 @@ Runaway argument?
 ! Paragraph ended before \pgfkeys@addpath was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
@@ -551,7 +551,7 @@ Runaway argument?
 ! Paragraph ended before \pgfkeys@splitter was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Missing character: There is no / in font nullfont!
@@ -559,40 +559,40 @@ Missing character: There is no / in font nullfont!
 ! Argument of \language@active@arg> has an extra }.
 <inserted text> 
                 \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
 ! Paragraph ended before \language@active@arg> was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
 ! Paragraph ended before \pgfkeys@addpath was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
 ! Paragraph ended before \pgfkeys@splitter was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Missing character: There is no / in font nullfont!
@@ -605,20 +605,20 @@ See the pgfkeys package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Argument of \language@active@arg> has an extra }.
 <inserted text> 
                 \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
 ! Paragraph ended before \language@active@arg> was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
@@ -626,19 +626,19 @@ shorten
 ! Paragraph ended before \pgfkeys@addpath was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Runaway argument?
@@ -646,7 +646,7 @@ shorten
 ! Paragraph ended before \pgfkeys@splitter was complete.
 <to be read again> 
                    \par 
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 Missing character: There is no / in font nullfont!
@@ -659,7 +659,7 @@ See the pgfkeys package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.42 ...>=1pt, node distance=2.2cm, on grid, auto]
+l.46 ...>=1pt, node distance=2.2cm, on grid, auto]
                                                   
 ? 
 
@@ -670,22 +670,24 @@ See the pgfkeys package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.50                     (
+l.54                     (
                           q0) edge[bend left] node{a} (q1)
 ? 
 ) (./chapters/4_edo_arte.tex
 
 [5 <./figures/lexic.png (PNG copy)>]
+
+[6]
 Cap\'{\i }tulo 4.
 ) (./chapters/5_propuesta.tex
 
-[6
+[7
 
 ]
 Cap\'{\i }tulo 5.
 )
 
-[7
+[8
 
 ] (./pt_angel.aux
 LaTeX Info: Redefining \. on input line 8.
@@ -697,10 +699,10 @@ L3 programming layer <2025-01-18>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 14457 strings out of 473197
- 309220 string characters out of 5718606
- 696631 words of memory out of 5000000
- 37472 multiletter control sequences out of 15000+600000
+ 14460 strings out of 473197
+ 309288 string characters out of 5718606
+ 696659 words of memory out of 5000000
+ 37475 multiletter control sequences out of 15000+600000
  563390 words of font info for 51 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,10n,87p,699b,930s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -711,10 +713,10 @@ ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/
 fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmsy10.pfb>
-Output written on pt_angel.pdf (8 pages, 108702 bytes).
+Output written on pt_angel.pdf (9 pages, 110340 bytes).
 PDF statistics:
- 94 PDF objects out of 1000 (max. 8388607)
- 52 compressed objects within 1 object stream
+ 97 PDF objects out of 1000 (max. 8388607)
+ 54 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  114 words of extra memory for PDF output out of 10000 (max. 10000000)
 
